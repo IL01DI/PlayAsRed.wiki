@@ -1,1 +1,1 @@
-This is where I record my edits.
+This is where I record all my edits and the difference between the original pret/pokered & the modified IL01D/PlayAsRed.
