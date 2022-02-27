@@ -1,4 +1,4 @@
-This will prevent from creating pokeblue.gbc & it's related, it converts "gb file" instead of "gbc file".
+This will prevent from creating pokeblue.gbc & it's related, it also converts "gb file" instead of "gbc file".
 
 ```diff
 - roms := pokered.gbc pokeblue.gbc pokeblue_debug.gbc
