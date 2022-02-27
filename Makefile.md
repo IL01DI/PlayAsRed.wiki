@@ -1,7 +1,7 @@
-Edit Makefile to prevent building pokeblue.gb & pokeblue_debug.gbc
-
+This will prevent from creating pokeblue.gb & it's related.
 ```
-roms := pokered.gbc pokeblue.gbc pokeblue_debug.gbc
+- roms := pokered.gbc pokeblue.gbc pokeblue_debug.gbc
++ roms := pokered.gb
 
 ...
 
