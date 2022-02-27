@@ -1,7 +1,7 @@
 This will prevent from creating pokeblue.gb & it's related.
 ```
 - roms := pokered.gbc pokeblue.gbc pokeblue_debug.gbc
-+ roms := pokered.gb
++ roms := pokered.gbc
 
 ...
 
